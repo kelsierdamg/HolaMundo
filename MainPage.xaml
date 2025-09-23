@@ -8,7 +8,7 @@
             <Image
                 Source="planeta_tierra.jpg"
                 Aspect="AspectFill"
-                Opacity="0.6"
+                Opacity="0.7"
                 SemanticProperties.Description="tierra" />
 
 
